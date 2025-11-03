@@ -22,9 +22,9 @@ import '@/app/globals.css'
 import '@assets/iconify-icons/generated-icons.css'
 
 export const metadata = {
-  title: 'Sneat - MUI Next.js Admin Dashboard Template',
+  title: 'ACI - Admin Dashboard',
   description:
-    'Sneat - MUI Next.js Admin Dashboard Template - is the most developer friendly & highly customizable Admin Dashboard Template based on MUI v5.'
+    'ACI — Administrative interface. A responsive, highly-customizable admin dashboard for managing ACI platform resources.'
 }
 
 const RootLayout = async (props: ChildrenType) => {
@@ -40,11 +40,11 @@ const RootLayout = async (props: ChildrenType) => {
       <body className='flex is-full min-bs-full flex-auto flex-col'>
         <InitColorSchemeScript attribute='data' defaultMode={systemMode} />
         <SessionProvider>
-        <ReduxProvider>
-          <LoadingProvider>
-            <AuthInitializer>{children}</AuthInitializer>
-          </LoadingProvider>
-        </ReduxProvider>
+          <ReduxProvider>
+            <LoadingProvider>
+              <AuthInitializer>{children}</AuthInitializer>
+            </LoadingProvider>
+          </ReduxProvider>
         </SessionProvider>
       </body>
     </html>
